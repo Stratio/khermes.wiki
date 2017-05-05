@@ -12,7 +12,7 @@ Once you have installed docker, go to the docker directory of khermes project an
 
 This command will start the following components:
 
-* Khermes: 1 seed and 3 nodes
+* Khermes cluster (1 seed, 3 nodes)
 * Kafka cluster
 * Confluent kafka schema-registry
 * Confluent kafka connect
