@@ -64,9 +64,33 @@ Now it's time to configure the twirl template:
 khermes> create twirl-template
 khermes> twirl-template> Please introduce the twirl-template name> t1
 ```
+And then copy and paste the following twirl template example:
 
+```
+@import scala.util.Random
+@import com.stratio.khermes.helpers.faker.Faker
 
-1. CONFIGURACION KHERMES (KAFKA, TWIRL-TEMPLATE, GENERATOR-CONFIG, AVRO-CONFIG)
+@(faker: Faker)
+@defining(faker.Geo.geolocation, faker.Music.playedSong) { case (randomGeo, randomSong) =>
+  {
+    "song": "@(randomSong.song)",
+    "artist": "@(randomSong.artist)",
+    "album": "@(randomSong.album)",
+    "genre": "@(randomSong.genre)",
+    "playduration": @(faker.Number.number(3,Positive)),
+    "rating": @(faker.Number.rating(5)),
+    "user": "@(faker.Name.fullName)",
+    "userType": "@(Seq("free", "membership")(Random.nextInt(2)))",
+    "city": "@(randomGeo.city)",
+    "location": "@(randomGeo.latitude),@(randomGeo.longitude)"
+    "startTime": "@(s"${Random.nextInt(24)}:${Random.nextInt(60)}:${Random.nextInt(60)}.${Random.nextInt(1000)}")"
+  }
+}
+```
+
+TODO!!
+
+1. CONFIGURACION KHERMES (GENERATOR-CONFIG, AVRO-CONFIG)
 2. CREAR ELASTIC CONECTOR
 3. CREAR ELASTIC TEMPLATE? INDEX?
 4. START
