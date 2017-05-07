@@ -1,27 +1,29 @@
 # Contents
 
+The aim of the Getting Started guide is to help Khermes users start playing around with the tool by setting up an environment and an example of data generation use case. The use case will generate data for a pretend music on-line platform. So, we'll be simulating users playing songs by creating a template that includes: song title, song genre, duration
+
 1. [Docker-compose](https://github.com/Stratio/khermes/wiki/Getting-started#Docker-compose)
 
 ## Docker-compose
 
 The easiest way to start playing around with khermes is by taking advantage of the docker-compose file that we have created for you. As a requirement you would need to install docker, see the docker official doc for further details: [Install docker](https://docs.docker.com/engine/installation/)
 
-Once you have installed docker, go to the docker directory of khermes project and execute the following command:
+Once you have installed docker, go to the docker directory of the khermes project and execute the following command:
 
-`docker-compose -f full-demo-compose.yml up`
+`docker-compose -f landoop-demo-compose.yml up`
 
 This command will start the following components:
 
 * Khermes cluster (1 seed, 3 nodes)
-* Kafka cluster
-* Confluent kafka schema-registry
-* Confluent kafka connect
+* Landoop development environment, that includes: Confluent OSS, Web tools and connectors
 * Elasticsearch
 * Kibana
 
-With these components you will have the following development environment:
+With these components you will have the following environment:
 
 [METER ESQUEMA]
+
+
 
 PASOS
 -----
