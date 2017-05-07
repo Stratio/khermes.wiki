@@ -203,7 +203,7 @@ curl -X POST "http://localhost:9200/khermes/khermes/_mapping" -d '{
        "usertype" : { "type" : "string"},
        "city" : { "type" : "string"},
        "location" : { "type" : "geo_point"},
-       "starttime" : { "type" : "string"},
+       "starttime" : { "type" : "string"}
    }}
 }'
 ```
