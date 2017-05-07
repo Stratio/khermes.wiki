@@ -41,6 +41,7 @@ Khermes need four configurations to start producing data: the twirl template tha
 So let's start configuring the twirl template, to do so type the following command within the khermes web console:
 
 `khermes> create kafka-config`
+
 `khermes> kafka-config> Please introduce the kafka-config name>`
 
 You should introduce a name for the kafka config that will be stored in zookeeper. And after that the console will ask you for a kafka configuration:
