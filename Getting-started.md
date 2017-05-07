@@ -228,3 +228,13 @@ Click on Validate and create button.
 After that, the data produced by khermes should be written to the khermes elasticsearch index.
 
 ### 3. Showing the data using kibana
+
+Go to the following url using your favourite browser:
+
+```
+http://localhost:5601
+```
+You should see the kibana interface. Go to the settings section of kibana and configure your index (khermes).
+
+Let's visualize a cool kibana's tile map, to do so go to the Visualize section -> Tile map -> From a new search -> Select geo coordinates -> Select the location field and click on the Play button. If everything is working fine you should see a map like the following:
+
