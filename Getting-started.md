@@ -238,3 +238,4 @@ You should see the kibana interface. Go to the settings section of kibana and co
 
 Let's visualize a cool kibana's tile map, to do so go to the Visualize section -> Tile map -> From a new search -> Select geo coordinates -> Select the location field and click on the Play button. If everything is working fine you should see a map like the following:
 
+[[https://github.com/Stratio/khermes/blob/master/doc/kibana.png|alt=getting-started-kibana]]
