@@ -150,6 +150,31 @@ Node Id                                   | Status
 8527069d-c1ea-4c67-bdfb-cdb1965bb2fa | false
 a37144da-757c-4bf7-aadf-2580dcb26f4c | false
 ```
+These are your khermes cluster nodes. As you can see all the nodes are in a "false" status it means that none of them are currently producing data. Let's start producing data in the first one, to do so, just type start in the web console and afterwards type the names of the twirl-template, kafka configuration, generator config, avro config and finally the first node id as below:
+
+```
+khermes> start
+khermes> start > Please introduce the twirl-template name> t1
+khermes> start > Please introduce the kafka-config name> k1
+khermes> start > Please introduce the generator-config name> g1
+khermes> start > Please introduce the avro-config name> a1
+khermes> start > Please introduce the node-ids> 180ce7c2-b113-4450-ab66-16d39cebe620
+Command result: OK
+```
+If you type in ls again you should see how the first node has started to produce data:
+```
+khermes> ls
+Node Id                                   | Status  
+-------------------------------------------------
+180ce7c2-b113-4450-ab66-16d39cebe620 | true
+a37144da-757c-4bf7-aadf-2580dcb26f4c | false
+13167b26-08c6-4b17-a751-d7fab8ae0877 | false
+8527069d-c1ea-4c67-bdfb-cdb1965bb2fa | false
+```
+The following sections will guide you to configure a kafka connector that will redirect the data produced to an Elasticsearch cluster and show the information using kibana. If you are not interested in this set-up you might stop reading here.
+
+
+
 TODO!!
 
 1. CONFIGURACION KHERMES (GENERATOR-CONFIG, AVRO-CONFIG)
