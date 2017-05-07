@@ -69,6 +69,7 @@ And then copy and paste the following twirl template example:
 ```
 @import scala.util.Random
 @import com.stratio.khermes.helpers.faker.Faker
+@import com.stratio.khermes.helpers.faker.generators.Positive
 
 @(faker: Faker)
 @defining(faker.Geo.geolocation, faker.Music.playedSong) { case (randomGeo, randomSong) =>
@@ -80,10 +81,10 @@ And then copy and paste the following twirl template example:
     "playduration": @(faker.Number.number(3,Positive)),
     "rating": @(faker.Number.rating(5)),
     "user": "@(faker.Name.fullName)",
-    "userType": "@(Seq("free", "membership")(Random.nextInt(2)))",
+    "usertype": "@(Seq("free", "membership")(Random.nextInt(2)))",
     "city": "@(randomGeo.city)",
     "location": "@(randomGeo.latitude),@(randomGeo.longitude)"
-    "startTime": "@(s"${Random.nextInt(24)}:${Random.nextInt(60)}:${Random.nextInt(60)}.${Random.nextInt(1000)}")"
+    "starttime": "@(s"${Random.nextInt(24)}:${Random.nextInt(60)}:${Random.nextInt(60)}.${Random.nextInt(1000)}")"
   }
 }
 ```
