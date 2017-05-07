@@ -223,6 +223,7 @@ name=elastic-khermes
 connection.url=http://localhost:9200
 connect.elastic.sink.kcql=INSERT INTO khermes SELECT song, artist, album, genre, playduration, rating, user, usertype, city, location, starttime FROM khermes
 ```
+Click on Validate and create button.
 
 After that, the data produced by khermes should be written to the khermes elasticsearch index.
 
