@@ -31,6 +31,11 @@ We have create a handy web console to easily interact with your khermes cluster.
 `http://localhost:8080/console`
 
 You should see the following console:
+[[https://github.com/Stratio/khermes/blob/master/doc/khermes-console.jpg|alt=khermes-console]]
+
+Try typing help to get the list of available commands!!
+
+
 
 
 
