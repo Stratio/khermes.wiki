@@ -22,10 +22,17 @@ This command will start the following components:
 After the docker images get downloaded (it might take a while) you will have the following environment up & running:
 [[https://github.com/Stratio/khermes/blob/master/doc/getting-started-env.jpg|alt=getting-started-environment]]
 
-Follow the next steps to have the demo running on your box.
+Once the docker images have been downloaded and everything is running follow the next steps to have the demo running on your box:
 
 ### 1. Setting up Khermes
------
+
+We have create a handy web console to easily interact with your khermes cluster. To access the console access to the following url using your favourite browser:
+
+`http://localhost:8080/console`
+
+You should see the following console:
+
+
 
 1. CONFIGURACION KHERMES (KAFKA, TWIRL-TEMPLATE, GENERATOR-CONFIG, AVRO-CONFIG)
 2. CREAR ELASTIC CONECTOR
