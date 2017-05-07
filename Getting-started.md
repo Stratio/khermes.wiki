@@ -83,7 +83,7 @@ And then copy and paste the following twirl template example:
     "user": "@(faker.Name.fullName)",
     "usertype": "@(Seq("free", "membership")(Random.nextInt(2)))",
     "city": "@(randomGeo.city)",
-    "location": "@(randomGeo.latitude),@(randomGeo.longitude)"
+    "location": "@(randomGeo.latitude),@(randomGeo.longitude)",
     "starttime": "@(s"${Random.nextInt(24)}:${Random.nextInt(60)}:${Random.nextInt(60)}.${Random.nextInt(1000)}")"
   }
 }
