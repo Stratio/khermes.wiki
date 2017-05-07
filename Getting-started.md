@@ -19,9 +19,9 @@ This command will start the following components:
 * Elasticsearch
 * Kibana
 
-With these components you will have the following environment:
+After the docker images get downloaded (it might take a while) you will have the following environment up & running:
 
-[METER ESQUEMA]
+
 
 
 
