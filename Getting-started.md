@@ -15,14 +15,16 @@ Once you have installed docker, go to the docker directory of the khermes projec
 This command will start the following components:
 
 * Khermes cluster (1 seed, 3 nodes)
-* Landoop development environment, that includes: Confluent OSS, Web tools and connectors
+* [Landoop development environment](http://www.landoop.com/kafka/fast-data-dev/), that includes: Confluent OSS, Web tools and connectors.
 * Elasticsearch
 * Kibana
 
 After the docker images get downloaded (it might take a while) you will have the following environment up & running:
 [[https://github.com/Stratio/khermes/blob/master/doc/getting-started-env.jpg|alt=getting-started-environment]]
 
-PASOS
+Follow the next steps to have the demo running on your box.
+
+### 1. Setting up Khermes
 -----
 
 1. CONFIGURACION KHERMES (KAFKA, TWIRL-TEMPLATE, GENERATOR-CONFIG, AVRO-CONFIG)
