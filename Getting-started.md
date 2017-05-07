@@ -87,7 +87,69 @@ And then copy and paste the following twirl template example:
   }
 }
 ```
+Let's configure the avro config. Type the following commands in the web console:
 
+```
+khermes> create avro-config
+khermes> avro-config> Please introduce the avro-config name> a1
+```
+And copy and paste the following avro configuration:
+
+```
+{
+	"type": "record",
+	"name": "khermes",
+	"fields": [{"name": "song","type": "string"},
+		   {"name": "artist","type": "string"},
+                   {"name": "album","type": "string"},
+		   {"name": "genre","type": "string"},
+                   {"name": "playduration","type": "int"},
+                   {"name": "rating","type": "int"},
+                   {"name": "user","type": "string"},
+                   {"name": "usertype","type": "string"},
+                   {"name": "city","type": "string"},
+                   {"name": "location","type": "string"},
+                   {"name": "starttime","type": "string"}]
+}
+```
+And finally let's configure the khermes generator:
+
+```
+khermes> create generator-config
+khermes> generator-config> Please introduce the generator-config name> g1
+```
+And then copy and paste the following configuration:
+
+```
+khermes {
+  templates-path = "/tmp/khermes/templates"
+  topic = "khermes"
+  template-name = "khermestemplate"
+  i18n = "ES"
+
+  timeout-rules {
+    number-of-events: 10
+    duration: 5 seconds
+  }
+
+  stop-rules {
+    number-of-events: 5000
+  }
+}
+```
+To better understand the timeout-rules and stop-rules see the Khermes configuration section (TO DO!!)
+
+We are set to start producing data!! To do so, let's check out the status of the cluster by typing the ls command in the webconsole. You should see an output like the following:
+
+```
+khermes> ls
+Node Id                                   | Status  
+-------------------------------------------------
+180ce7c2-b113-4450-ab66-16d39cebe620 | false
+13167b26-08c6-4b17-a751-d7fab8ae0877 | false
+8527069d-c1ea-4c67-bdfb-cdb1965bb2fa | false
+a37144da-757c-4bf7-aadf-2580dcb26f4c | false
+```
 TODO!!
 
 1. CONFIGURACION KHERMES (GENERATOR-CONFIG, AVRO-CONFIG)
