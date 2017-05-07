@@ -26,23 +26,23 @@ Once the docker images have been downloaded and everything is running follow the
 
 ### 1. Setting up Khermes
 
-We have create a handy web console to easily interact with your khermes cluster. To access the console access to the following url using your favourite browser:
+We have create a handy web console to easily interact with your khermes cluster. To access the console go to the following url using your favourite browser:
 
 `http://localhost:8080/console`
 
-You should see the following console:
+You should see a console like this:
 
 [[https://github.com/Stratio/khermes/blob/master/doc/khermes-console.png|alt=khermes-console]]
 
 Try typing help to get the list of available commands!!
 
-Khermes need four configurations to start producing data: the twirl template that khermes will use to produce data, the kafka cluster that khermes will get connected to, the avro configuration that will be stored within the schema registry and finally the own khermes configuration. This configurations will be stored in zookeeper , this way, you will be able to re-use them the next time you start your khermes cluster.
+Khermes need four configurations to start producing data: the twirl template that khermes will use to produce data, the kafka cluster that khermes will get connected to, the avro configuration that will be stored within the schema registry and finally the khermes configuration. These configurations will be stored in zookeeper, this way, you will be able to re-use them the next time you start your khermes cluster.
 
-So let's start configuring the twirl template, to do so type the following command within the khermes web console:
-
-`khermes> create kafka-config`
-
-`khermes> kafka-config> Please introduce the kafka-config name>`
+So let's start configuring the kafka configuration, to do so type the following command within the khermes web console:
+```
+khermes> create kafka-config
+khermes> kafka-config> Please introduce the kafka-config name>
+```
 
 You should introduce a name for the kafka config that will be stored in zookeeper. And after that the console will ask you for a kafka configuration:
 
