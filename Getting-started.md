@@ -36,9 +36,16 @@ You should see the following console:
 
 Try typing help to get the list of available commands!!
 
-Khermes need four configurations to start producing data: the twirl template that khermes will use to produce data, the kafka cluster that khermes will get connected to, the avro configuration that will be stored within the schema registry and finally the own khermes configuration.
+Khermes need four configurations to start producing data: the twirl template that khermes will use to produce data, the kafka cluster that khermes will get connected to, the avro configuration that will be stored within the schema registry and finally the own khermes configuration. This configurations will be stored in zookeeper , this way, you will be able to re-use them the next time you start your khermes cluster.
 
-So let's start configuring the twirl template:
+So let's start configuring the twirl template, to do so type the following command within the khermes web console:
+
+`khermes> create kafka-config
+khermes> kafka-config> Please introduce the kafka-config name>`
+
+You should introduce a name for the kafka config that will be stored in zookeeper. And after that the console will ask you for a kafka configuration:
+
+`khermes> kafka-config> Please introduce the kafka-config>`
 
 
 
