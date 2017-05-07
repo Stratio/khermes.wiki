@@ -31,10 +31,14 @@ We have create a handy web console to easily interact with your khermes cluster.
 `http://localhost:8080/console`
 
 You should see the following console:
-[[https://github.com/Stratio/khermes/blob/master/doc/khermes-console.jpg|alt=khermes-console]]
+
+[[https://github.com/Stratio/khermes/blob/master/doc/khermes-console.png|alt=khermes-console]]
 
 Try typing help to get the list of available commands!!
 
+Khermes need four configurations to start producing data: the twirl template that khermes will use to produce data, the kafka cluster that khermes will get connected to, the avro configuration that will be stored within the schema registry and finally the own khermes configuration.
+
+So let's start configuring the twirl template:
 
 
 
