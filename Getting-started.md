@@ -48,7 +48,14 @@ You should introduce a name for the kafka config that will be stored in zookeepe
 
 `khermes> kafka-config> Please introduce the kafka-config>`
 
+Copy and paste the following kafka configuration example:
 
+`kafka {
+  bootstrap.servers="localhost:9092"
+  key.serializer = "io.confluent.kafka.serializers.KafkaAvroSerializer"
+  value.serializer = "io.confluent.kafka.serializers.KafkaAvroSerializer"
+  schema.registry.url = "http://localhost:8081"
+}`
 
 
 1. CONFIGURACION KHERMES (KAFKA, TWIRL-TEMPLATE, GENERATOR-CONFIG, AVRO-CONFIG)
