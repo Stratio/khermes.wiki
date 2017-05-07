@@ -22,7 +22,7 @@ This command will start the following components:
 After the docker images get downloaded (it might take a while) you will have the following environment up & running:
 [[https://github.com/Stratio/khermes/blob/master/doc/getting-started-env.jpg|alt=getting-started-environment]]
 
-Once the docker images have been downloaded and everything is running follow the next steps to have the demo running on your box:
+Once the docker images have been downloaded and everything is running follow the next steps to have the khermes environment running on your box:
 
 ### 1. Setting up Khermes
 
