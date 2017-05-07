@@ -173,11 +173,49 @@ a37144da-757c-4bf7-aadf-2580dcb26f4c | false
 ```
 The following sections will guide you to configure a kafka connector that will redirect the data produced to an Elasticsearch cluster and show the information using kibana. If you are not interested in this set-up you might stop reading here.
 
+### 1. Setting up an Elasticsearch connector
+
+Firstly we need to create the Elasticsearch index. Open a terminal and type in the following two commands:
+
+```
+curl -XPUT 'localhost:9200/khermes?pretty' -H 'Content-Type: application/json' -d'
+{
+    "settings" : {
+        "index" : {
+            "number_of_shards" : 1, 
+            "number_of_replicas" : 1 
+        }
+    }
+}'
+```
+```
+curl -X POST "http://localhost:9200/khermes/khermes/_mapping" -d '{
+   "khermes" : {
+   "properties" : {
+       "song" : { "type" : "string"},
+       "artist" : { "type" : "string"},
+       "album" : { "type" : "string"},
+       "genre" : { "type" : "string"},
+       "playduration" : { "type" : "integer"},
+       "rating" : { "type" : "integer"},
+       "user" : { "type" : "string"},
+       "usertype" : { "type" : "string"},
+       "city" : { "type" : "string"},
+       "location" : { "type" : "geo_point"},
+       "starttime" : { "type" : "string"},
+   }}
+}'
+```
+And now we should create the Elasticsearch connector. We will use the cool landoop interfaz to do so, go to the following url in your browser:
+
+```
+http://localhost:3030/
+```
+You should see the landoop kafka development environment UI. Go to the Kafka Connect section -> Click on New -> Select Elasticsearch in the list of available connectors and copy the following configuration in the text area:
 
 
 TODO!!
 
-1. CONFIGURACION KHERMES (GENERATOR-CONFIG, AVRO-CONFIG)
 2. CREAR ELASTIC CONECTOR
 3. CREAR ELASTIC TEMPLATE? INDEX?
 4. START
