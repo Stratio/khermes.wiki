@@ -10,7 +10,7 @@ The easiest way to start playing around with khermes is by taking advantage of t
 
 Once you have installed docker, go to the docker directory of the khermes project and execute the following command:
 
-`docker-compose -f landoop-demo-compose.yml up`
+`docker-compose -f docker/landoop-demo-compose.yml up`
 
 This command will start the following components:
 
