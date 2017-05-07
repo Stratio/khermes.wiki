@@ -173,7 +173,7 @@ a37144da-757c-4bf7-aadf-2580dcb26f4c | false
 ```
 The following sections will guide you to configure a kafka connector that will redirect the data produced to an Elasticsearch cluster and show the information using kibana. If you are not interested in this set-up you might stop reading here.
 
-### 1. Setting up an Elasticsearch connector
+### 2. Setting up an Elasticsearch connector
 
 Firstly we need to create the Elasticsearch index. Open a terminal and type in the following two commands:
 
@@ -213,10 +213,16 @@ http://localhost:3030/
 ```
 You should see the landoop kafka development environment UI. Go to the Kafka Connect section -> Click on New -> Select Elasticsearch in the list of available connectors and copy the following configuration in the text area:
 
+```
+connector.class=com.datamountaineer.streamreactor.connect.elastic.ElasticSinkConnector
+type.name=khermes
+topics=khermes
+tasks.max=1
+name=elastic-khermes
+connection.url=http://localhost:9200
+connect.elastic.sink.kcql=INSERT INTO khermes SELECT song, artist, album, genre, playduration, rating, user, usertype, city, location, starttime FROM khermes
+```
 
-TODO!!
+After that, the data produced by khermes should be written to the khermes elasticsearch index.
 
-2. CREAR ELASTIC CONECTOR
-3. CREAR ELASTIC TEMPLATE? INDEX?
-4. START
-5. CHECK EVERYTHING WORKING
+### 3. Showing the data using kibana
