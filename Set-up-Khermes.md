@@ -3,7 +3,7 @@ Once you have a khermes cluster up & running (see the [Getting started section](
 Khermes need four components to start producing data:
 
 1. [Kafka cluster](https://github.com/Stratio/khermes/wiki/Set-up-Khermes#kafka-config): the kafka cluster that khermes will get connected to
-* Twirl template: it will define the random data that khermes will produce 
+2. [Twirl template](https://github.com/Stratio/khermes/wiki/Set-up-Khermes#twirl-template): it will define the random data that khermes will produce 
 * Khermes configuration: it will define the way that khermes will produce data (see below for further explanations). 
 * Avro configuration (optional): if you want to redirect the data produced by khermes to a kafka connector you will need to define the avro configuration that will be stored in the schema registry. **If you just want to consume the data produced by khermes with a kafka consumer you DO NOT need to define this configuration**
 
@@ -19,7 +19,7 @@ You should see a console like this:
 
 Try typing help to get the list of available commands!!
 
-## <a name="kafka-config"></a>1. Kafka configuration
+## <a name="kafka-config"></a>1. Kafka cluster
 
 So let's start configuring the kafka configuration, to do so type the following command within the khermes web console:
 ```
@@ -42,6 +42,8 @@ kafka {
 }
 ```
 Values are self-explanatory. To see a list of all configuration values available please see the kafka producer configuration official documentation: [Kafka producer config](https://kafka.apache.org/0101/documentation.html#producerconfigs)
+
+## <a name="twirl-template"></a>2. Twirl template
 
 Now it's time to configure the twirl template:
 
@@ -73,6 +75,8 @@ And then copy and paste the following twirl template example:
   }
 }
 ```
+
+
 Let's configure the avro config. Type the following commands in the web console:
 
 ```
