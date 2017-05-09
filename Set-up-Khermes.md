@@ -4,8 +4,8 @@ Khermes need four components to start producing data:
 
 1. [Kafka cluster](https://github.com/Stratio/khermes/wiki/Set-up-Khermes#kafka-config): the kafka cluster that khermes will get connected to
 2. [Twirl template](https://github.com/Stratio/khermes/wiki/Set-up-Khermes#twirl-template): it will define the random data that khermes will produce 
-* Khermes configuration: it will define the way that khermes will produce data (see below for further explanations). 
-* Avro configuration (optional): if you want to redirect the data produced by khermes to a kafka connector you will need to define the avro configuration that will be stored in the schema registry. **If you just want to consume the data produced by khermes with a kafka consumer you DO NOT need to define this configuration**
+3. [Khermes configuration](https://github.com/Stratio/khermes/wiki/Set-up-Khermes#khermes-config): it will define the way that khermes will produce data. 
+4. [Avro configuration (optional)](https://github.com/Stratio/khermes/wiki/Set-up-Khermes#avro-config): if you want to redirect the data produced by khermes to a kafka connector you will need to define the avro configuration that will be stored in the schema registry. **If you just want to consume the data produced by khermes with a kafka consumer you DO NOT need to define this configuration**
 
 These configurations will be stored in zookeeper, this way, you will be able to re-use them the next time you start your khermes cluster.
 
@@ -75,7 +75,36 @@ And then copy and paste the following twirl template example:
   }
 }
 ```
+## <a name="khermes-config"></a>3. Khermes configuration
 
+Let's configure the khermes generator:
+
+```
+khermes> create generator-config
+khermes> generator-config> Please introduce the generator-config name> g1
+```
+And then copy and paste the following configuration:
+
+```
+khermes {
+  templates-path = "/tmp/khermes/templates"
+  topic = "khermes"
+  template-name = "khermestemplate"
+  i18n = "EN"
+
+  timeout-rules {
+    number-of-events: 10
+    duration: 5 seconds
+  }
+
+  stop-rules {
+    number-of-events: 5000
+  }
+}
+```
+To better understand the timeout-rules and stop-rules see the Khermes configuration section (TO DO!!)
+
+## <a name="avro-config"></a>4. Avro configuration
 
 Let's configure the avro config. Type the following commands in the web console:
 
@@ -102,32 +131,7 @@ And copy and paste the following avro configuration:
                    {"name": "starttime","type": "string"}]
 }
 ```
-And finally let's configure the khermes generator:
 
-```
-khermes> create generator-config
-khermes> generator-config> Please introduce the generator-config name> g1
-```
-And then copy and paste the following configuration:
-
-```
-khermes {
-  templates-path = "/tmp/khermes/templates"
-  topic = "khermes"
-  template-name = "khermestemplate"
-  i18n = "EN"
-
-  timeout-rules {
-    number-of-events: 10
-    duration: 5 seconds
-  }
-
-  stop-rules {
-    number-of-events: 5000
-  }
-}
-```
-To better understand the timeout-rules and stop-rules see the Khermes configuration section (TO DO!!)
 
 We are set to start producing data!! To do so, let's check out the status of the cluster by typing the ls command in the webconsole. You should see an output like the following:
 
