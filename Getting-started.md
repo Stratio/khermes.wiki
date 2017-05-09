@@ -247,7 +247,7 @@ Let's visualize a cool kibana's tile map, to do so go to the Visualize section -
 
 # <a name="standalone"></a>2. Standalone
 
-*Prerequisites*: To run khermes on the standalone mode you will need a zookeeper and kafka clusters running. To complete this guide we have used Apache Zookeeper 3.4.9 and Apache Kafka 0.10.1.1.
+:warning: To run khermes on the standalone mode you will need a zookeeper and kafka clusters running. To complete this guide we have used [Apache Zookeeper 3.4.9](http://zookeeper.apache.org/releases.html#download) and [Apache Kafka 0.10.1.1](https://kafka.apache.org/downloads)Apache Kafka 0.10.1.1.
 
 If you want to start a khermes cluster without using docker you firstly need to generate the khermes artifact. To do so, go to the root folder of the project and execute the following command:
 
