@@ -247,6 +247,8 @@ Let's visualize a cool kibana's tile map, to do so go to the Visualize section -
 
 # <a name="standalone"></a>2. Standalone
 
+*Prerequisites*: To run khermes on the standalone mode you will need a zookeeper and kafka clusters running. To complete this guide we have used Apache Zookeeper 3.4.9 and Apache Kafka 0.10.1.1.
+
 If you want to start a khermes cluster without using docker you firstly need to generate the khermes artifact. To do so, go to the root folder of the project and execute the following command:
 
 ```
@@ -262,4 +264,12 @@ To check out that the seed is running fine please go to the following url using 
 http://localhost:8080/console
 ```
 And type the ls command within the web console. You should see an output like the following:
+
+[[https://github.com/Stratio/khermes/blob/master/doc/khermes-console-seed.png|alt=khermes-console-seed]]
+
+Cool! You have a khermes cluster running locally. It's time to add nodes to the cluster. Let's execute the following command:
+
+If you go back to the web console and execute ls again you should see how 2 nodes have joined the cluster.
+
+
 
