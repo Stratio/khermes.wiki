@@ -81,7 +81,7 @@ To find out more about twirl templates check out the [twirl github project](http
 
 ## <a name="khermes-config"></a>3. Khermes configuration
 
-Let's configure the khermes generator:
+Let's configure now the khermes generator. Type in the following in the web console:
 
 ```
 khermes> create generator-config
@@ -106,11 +106,18 @@ khermes {
   }
 }
 ```
-To better understand the timeout-rules and stop-rules see the Khermes configuration section (TO DO!!)
+As you can see in the example you should define several fields:
+
+* templates-path: The path where you templates will get compiled
+* topic: The kafka topic where the random data will be generated
+* template-name: The name for the compiled template
+* i18n: This will define the locale that khermes will use to produce random data. So far we have implemented to locales (EN: English, ES: Spanish). If you configure khermes with EN locale then it will, for instance, produce English names like (John, Mark...) whereas if you set-up the ES locale it will produce Spanish names like (Juan, Antonio...)
+* timeout-rules (optional): If you set the number-of-events to 10 and the duration to 5 seconds it means that khermes will stop producing data for 5 seconds each 10 events.
+* stop-rules (optional): If you set the number-of-events field to 5000 it means that khermes will stop producing data after producing 5000 events.
 
 ## <a name="avro-config"></a>4. Avro configuration
 
-Let's configure the avro config. Type the following commands in the web console:
+As said previously this configuration is optional. To set up the avro configuration please type the following commands in the web console:
 
 ```
 khermes> create avro-config
@@ -135,7 +142,7 @@ And copy and paste the following avro configuration:
                    {"name": "starttime","type": "string"}]
 }
 ```
-
+To find out further information about avro do please check out the [official documentation](https://avro.apache.org/docs/current/).
 
 We are set to start producing data!! To do so, let's check out the status of the cluster by typing the ls command in the webconsole. You should see an output like the following:
 
