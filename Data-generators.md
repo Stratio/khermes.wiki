@@ -30,7 +30,15 @@ Based on [Faker](https://github.com/stympy/faker) we have develop random generat
   dateTime("1970-1-12" ,"2017-1-1") → 2005-03-01T20:34:30.000+01:00
   time() → 15:30:00.000+01:00
 ```
+* Email generation:
+```
+  address(fullname) → paulbrown@gmail.com
+```
 * Music generation:
 ```
   playedSong() → {"song": "Shape of You", "artist": "Ed Sheeran", "album": "Shape of You", "genre": "Pop"}
 ```
+See below a twirl template example to better understand how these generators should be used in the khermes configuration:
+
+
+
