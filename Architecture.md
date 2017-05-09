@@ -7,4 +7,4 @@ The main idea behind Khermes is to run nodes that produce messages. These nodes 
 
 See below a khermes architecture diagram:
 
-[[https://github.com/Stratio/khermes/blob/master/doc/khermes-architecture.jpg|alt=khermes-architecture]]
+[[https://github.com/Stratio/khermes/blob/master/doc/khermes-architecture.png|alt=khermes-architecture]]
