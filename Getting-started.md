@@ -257,3 +257,9 @@ After executing the command move to the scripts directory. In this directory you
 ```
 ./seed
 ```
+To check out that the seed is running fine please go to the following url using your favourite browser:
+```
+http://localhost:8080
+```
+And type the ls command within the web console. You should see an output like the following:
+
