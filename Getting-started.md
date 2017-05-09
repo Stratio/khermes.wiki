@@ -267,9 +267,17 @@ And type the ls command within the web console. You should see an output like th
 
 [[https://github.com/Stratio/khermes/blob/master/doc/khermes-console-seed.png|alt=khermes-console-seed]]
 
-Cool! You have a khermes cluster running locally. It's time to add nodes to the cluster. Let's execute the following command:
+Cool! You have a khermes cluster running locally. It's time to add nodes to the cluster. Open a new terminal go to the khermes project's scripts directory and execute the following command:
 
-If you go back to the web console and execute ls again you should see how 2 nodes have joined the cluster.
+```
+./nodes
+```
+
+If you go back to the web console and execute ls again you should see how four nodes more have joined the cluster:
+
+Nice! You have now a khermes cluster up & running with one seed and four nodes.
+
+To start producing random data please follow the Configure khermes guide.
 
 
 
