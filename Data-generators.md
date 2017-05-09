@@ -40,5 +40,26 @@ Based on [Faker](https://github.com/stympy/faker) we have develop random generat
 ```
 See below a twirl template example to better understand how these generators should be used in the khermes configuration:
 
+```
+@import scala.util.Random
+@import com.stratio.khermes.helpers.faker.Faker
+@import com.stratio.khermes.helpers.faker.generators.Positive
 
+@(faker: Faker)
+@defining(faker.Geo.geolocation, faker.Music.playedSong) { case (randomGeo, randomSong) =>
+  {
+    "song": "@(randomSong.song)",
+    "artist": "@(randomSong.artist)",
+    "album": "@(randomSong.album)",
+    "genre": "@(randomSong.genre)",
+    "playduration": @(faker.Number.number(3,Positive)),
+    "rating": @(faker.Number.rating(5)),
+    "user": "@(faker.Name.fullName)",
+    "usertype": "@(Seq("free", "membership")(Random.nextInt(2)))",
+    "city": "@(randomGeo.city)",
+    "location": "@(randomGeo.latitude),@(randomGeo.longitude)",
+    "starttime": "@(s"${Random.nextInt(24)}:${Random.nextInt(60)}:${Random.nextInt(60)}.${Random.nextInt(1000)}")"
+  }
+}
+```
 
