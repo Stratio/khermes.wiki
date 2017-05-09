@@ -2,8 +2,8 @@ Once you have a khermes cluster up & running (see the [Getting started section](
 
 Khermes need four components to start producing data:
 
-* Twirl template: it will define the random data that khermes will produce
-* Kafka cluster: the kafka cluster that khermes will get connected to
+1. [Kafka cluster](https://github.com/Stratio/khermes/wiki/Set-up-Khermes#kafka-config): the kafka cluster that khermes will get connected to
+* Twirl template: it will define the random data that khermes will produce 
 * Khermes configuration: it will define the way that khermes will produce data (see below for further explanations). 
 * Avro configuration (optional): if you want to redirect the data produced by khermes to a kafka connector you will need to define the avro configuration that will be stored in the schema registry. **If you just want to consume the data produced by khermes with a kafka consumer you DO NOT need to define this configuration**
 
@@ -18,6 +18,8 @@ You should see a console like this:
 [[https://github.com/Stratio/khermes/blob/master/doc/khermes-console.png|alt=khermes-console]]
 
 Try typing help to get the list of available commands!!
+
+## <a name="kafka-config"></a>1. Kafka configuration
 
 So let's start configuring the kafka configuration, to do so type the following command within the khermes web console:
 ```
