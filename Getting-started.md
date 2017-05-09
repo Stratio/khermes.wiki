@@ -9,7 +9,7 @@ You have several options to get khermes up & running:
 
  
 
-### <a name="docker-compose"></a>Docker-compose
+# <a name="docker-compose"></a>1. Docker-compose
 
 The easiest way to start playing around with khermes is by taking advantage of the docker-compose file that we have created for you. As a requirement you would need to install docker, see the docker official doc for further details: [Install docker](https://docs.docker.com/engine/installation/)
 
@@ -29,7 +29,7 @@ After the docker images get downloaded (it might take a while) you will have the
 
 Once everything is running fine follow the next steps to have the khermes environment running on your box:
 
-### 1. Setting up Khermes
+## 1.1. Setting up Khermes
 
 We have create a handy web console to easily interact with your khermes cluster. To access the console go to the following url using your favourite browser:
 
@@ -179,7 +179,7 @@ a37144da-757c-4bf7-aadf-2580dcb26f4c | false
 ```
 The following sections will guide you to configure a kafka connector that will redirect the data produced to an Elasticsearch cluster and show the information using kibana. If you are not interested in this set-up you might stop reading here.
 
-### 2. Setting up an Elasticsearch connector
+## 1.2. Setting up an Elasticsearch connector
 
 Firstly we need to create the Elasticsearch index. Open a terminal and type in the following two commands:
 
@@ -232,7 +232,7 @@ Click on Validate and create button.
 
 After that, the data produced by khermes should be written to the khermes elasticsearch index.
 
-### 3. Showing the data using kibana
+## 1.3. Showing the data using kibana
 
 Go to the following url using your favourite browser:
 
@@ -245,4 +245,4 @@ Let's visualize a cool kibana's tile map, to do so go to the Visualize section -
 
 [[https://github.com/Stratio/khermes/blob/master/doc/kibana.png|alt=getting-started-kibana]]
 
-### <a name="standalone"></a>Standalone
+# <a name="standalone"></a>2. Standalone
