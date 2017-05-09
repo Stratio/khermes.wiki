@@ -246,3 +246,14 @@ Let's visualize a cool kibana's tile map, to do so go to the Visualize section -
 [[https://github.com/Stratio/khermes/blob/master/doc/kibana.png|alt=getting-started-kibana]]
 
 # <a name="standalone"></a>2. Standalone
+
+If you want to start a khermes cluster without using docker you firstly need to generate the khermes artifact. To do so, go to the root folder of the project and execute the following command:
+
+```
+mvn clean package
+```
+After executing the command move to the scripts directory. In this directory you will find several shell scripts that will help you to start a khermes cluster. Let's start by running a cluster seed executing the following command:
+
+```
+./seed
+```
