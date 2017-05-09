@@ -1,4 +1,6 @@
 1. [What is Khermes?](#whatiskhermes)
+2. [What is Khermes For?](#whatiskhermes)
+x. [How can I start using Khermes?](#startusing)
 
 ### <a name="whatiskhermes"></a>What is Khermes?
 
@@ -9,6 +11,10 @@ When you have a complex system architecture with a huge variety of services, the
 **History of Khermes**
 
 Khermes evolved out of the Stratio platform need of producing data to show and test the different components of the platform. To do so the Stratio team created a pretty simple data generator called [fakenator](https://github.com/Stratio/fakenator) in 2015. In 2016 the tool evolve and mature and many teams within Stratio used it. In 2017 with the irruption of distributed systems within Stratio the team decided to created a distributed data generator that will allow the users to define data on-the-fly and produce it in a distributed way. This has resulted in a much more powerful data generation tool.
+
+### <a name="startusing"></a>How can I start using Khermes?
+
+We recommend to check out the [Getting started section](https://github.com/Stratio/khermes/wiki/Getting-started) to find out how to start generating random data using khermes.
 
 TODO
 -----
