@@ -1,0 +1,3 @@
+* **Is Zookeeper needed to run Khermes?.** Yes, at this moment it is mandatory to have an instance of Zookeper in order to run Khermes.
+* **Is Apache Kafka needed to run Khermes?.** Yes, at the end all generated event will be persisted in Kafka and right now there are not any other possibility.
+* **Is there any throughput limitation?.** No, Khermes is designed to scale out of the box adding infinite nodes in an Akka cluster.
