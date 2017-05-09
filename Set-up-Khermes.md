@@ -1,1 +1,1 @@
-adf
+Once you have a khermes cluster up & running (see the Getting started section to see how to do so) it's time to set up your khermes cluster to start producing data.
