@@ -126,7 +126,7 @@ khermes {
   templates-path = "/tmp/khermes/templates"
   topic = "khermes"
   template-name = "khermestemplate"
-  i18n = "ES"
+  i18n = "EN"
 
   timeout-rules {
     number-of-events: 10
