@@ -277,7 +277,7 @@ If you go back to the web console and execute ls again you should see how four n
 
 Nice! You have now a khermes cluster up & running with one seed and four nodes.
 
-To start producing random data please follow the Configure khermes guide.
+To start producing random data please follow read the Configure khermes section.
 
 
 
