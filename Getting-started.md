@@ -8,7 +8,7 @@ The aim of the Getting Started guide is to help Khermes users start playing arou
 
 The easiest way to start playing around with khermes is by taking advantage of the docker-compose file that we have created for you. As a requirement you would need to install docker, see the docker official doc for further details: [Install docker](https://docs.docker.com/engine/installation/)
 
-Once you have clone the project and installed docker, execute the following command in the project's root folder:
+Once you have cloned the project and installed docker, execute the following command in the project's root folder:
 
 `docker-compose -f docker/landoop-demo-compose.yml up`
 
