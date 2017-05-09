@@ -30,8 +30,9 @@ Once everything is running fine follow the next steps to have the khermes enviro
 
 ## 1.1. Setting up Khermes
 
+To find out how to set up khermes please read through the [Set up khermes section](https://github.com/Stratio/khermes/wiki/Set-up-Khermes).
 
-The following sections will guide you to configure a kafka connector that will redirect the data produced to an Elasticsearch cluster and show the information using kibana. If you are not interested in this set-up you might stop reading here.
+The following sections of the docker-compose tutorial will guide you to configure a kafka connector that will redirect the data produced by khermes to an Elasticsearch cluster and show the information using kibana. If you are not interested in this set-up you might stop reading here.
 
 ## 1.2. Setting up an Elasticsearch connector
 
