@@ -2,7 +2,12 @@
 
 The aim of the Getting Started guide is to help Khermes users start playing around with the tool by setting up an environment and an example of data generation use case. The use case will generate data for a pretend music on-line platform. So, we'll be simulating users playing songs by creating a template that includes: song title, artist, genre, album, duration, rating, city and so on...
 
-1. [Docker-compose](https://github.com/Stratio/khermes/wiki/Getting-started#docker-compose)
+You have several options to get khermes up & running:
+
+1. [Docker-compose](https://github.com/Stratio/khermes/wiki/Getting-started#docker-compose): We have "cooked" a docker-compose file for you that will download and start all the components need to have a full demo running.
+2. [Standalone](https://github.com/Stratio/khermes/wiki/Getting-started#standalone): If you do not want to use docker we have created several scripts that will help you to deploy your khermes cluster locally (you will need a zookeeper and kafka clusters running)
+
+ 
 
 ### <a name="docker-compose"></a>Docker-compose
 
@@ -239,3 +244,5 @@ You should see the kibana interface. Go to the settings section of kibana and co
 Let's visualize a cool kibana's tile map, to do so go to the Visualize section -> Tile map -> From a new search -> Select geo coordinates -> Select the location field and click on the Play button. If everything is working fine you should see a map like the following:
 
 [[https://github.com/Stratio/khermes/blob/master/doc/kibana.png|alt=getting-started-kibana]]
+
+### <a name="standalone"></a>Standalone
