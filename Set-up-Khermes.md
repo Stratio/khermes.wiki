@@ -1,1 +1,1 @@
-Once you have a khermes cluster up & running (see the Getting started section to see how to do so) it's time to set up your khermes cluster to start producing data.
+Once you have a khermes cluster up & running (see the [Getting started section](https://github.com/Stratio/khermes/wiki/Set-up-Khermes) to see how to do so) it's time to set up your khermes cluster to start producing data.
