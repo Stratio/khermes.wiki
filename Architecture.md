@@ -6,5 +6,5 @@ The main idea behind Khermes is to run nodes that produce messages. These nodes 
     * All configurations will be persisted within Zookeeper, that way you might reuse it where you stop and restart your khermes cluster (for this reason it is mandatory to have a running instance of zookeeper in our system).
 
 See below a khermes architecture diagram:
-    
-<img src="doc/khermes-architecture.png?raw=true">
+
+[[https://github.com/Stratio/khermes/blob/master/doc/khermes-architecture.jpg|alt=khermes-architecture]]
