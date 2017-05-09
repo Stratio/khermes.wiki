@@ -7,7 +7,6 @@ You have several options to get khermes up & running:
 1. [Docker-compose](https://github.com/Stratio/khermes/wiki/Getting-started#docker-compose): We have "cooked" a docker-compose file for you that will download and start all the components need to have a full demo running.
 2. [Standalone](https://github.com/Stratio/khermes/wiki/Getting-started#standalone): If you do not want to use docker we have created several scripts that will help you to deploy your khermes cluster locally (you will need a zookeeper and kafka clusters running)
 
- 
 
 # <a name="docker-compose"></a>1. Docker-compose
 
@@ -278,6 +277,4 @@ If you go back to the web console and execute ls again you should see how four n
 Nice! You have now a khermes cluster up & running with one seed and four nodes.
 
 To start producing random data please follow read the Configure khermes section.
-
-
 
