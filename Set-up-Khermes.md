@@ -5,7 +5,7 @@ Khermes need four components to start producing data:
 * Twirl template: it will define the random data that khermes will produce
 * Kafka cluster: the kafka cluster that khermes will get connected to
 * Khermes configuration: it will define the way that khermes will produce data (see below for further explanations). 
-* Avro configuration (optional): if you want to redirect the data produced by khermes to a kafka connector you will need to define the avro configuration that will be stored in the schema registry. *If you just want to consume the data produced by khermes with a kafka consumer you DO NOT need to define this configuration*
+* Avro configuration (optional): if you want to redirect the data produced by khermes to a kafka connector you will need to define the avro configuration that will be stored in the schema registry. **If you just want to consume the data produced by khermes with a kafka consumer you DO NOT need to define this configuration**
 
 These configurations will be stored in zookeeper, this way, you will be able to re-use them the next time you start your khermes cluster.
 
