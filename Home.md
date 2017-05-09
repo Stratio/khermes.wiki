@@ -22,14 +22,7 @@ Khermes is designed to do the following:
 
 If you want to find out more about the khermes architecture, check out the [Architecture section](https://github.com/Stratio/khermes/wiki/Architecture).
 
-### <a name="startusing"></a>How can I start using Khermes?
+### <a name="startusing"></a>3. How can I start using Khermes?
 
 We recommend to check out the [Getting started section](https://github.com/Stratio/khermes/wiki/Getting-started) to find out how to start generating random data using khermes.
-
-TODO
------
-
-What Problem Does Khermes Solve?
-What Design Principles Underlie Khermes?
-How Does Khermes Accomplish Its Goals?
 
