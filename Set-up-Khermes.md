@@ -19,8 +19,6 @@ You should see a console like this:
 
 Try typing help to get the list of available commands!!
 
-
-
 So let's start configuring the kafka configuration, to do so type the following command within the khermes web console:
 ```
 khermes> create kafka-config
@@ -31,7 +29,7 @@ You should introduce a name for the kafka config that will be stored in zookeepe
 
 `khermes> kafka-config> Please introduce the kafka-config>`
 
-Copy and paste the following kafka configuration example:
+Following is a kafka configuration example:
 
 ```
 kafka {
@@ -41,6 +39,8 @@ kafka {
   schema.registry.url = "http://localhost:8081"
 }
 ```
+Values are self-explanatory. To see a list of all configuration values available please see the kafka producer configuration official documentation: [Kafka producer config](https://kafka.apache.org/0101/documentation.html#producerconfigs)
+
 Now it's time to configure the twirl template:
 
 ```
