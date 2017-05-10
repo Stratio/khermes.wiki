@@ -75,7 +75,7 @@ And then copy and paste the following twirl template example:
   }
 }
 ```
-As you can see in the template you firstly should import the classes that you will need within the template. Then you will define a json-like structure where you define how your fields will be called and the generator that you want to use for the field (check out the [Data generators section] (https://github.com/Stratio/khermes/wiki/Data-generators) to find out more). You are also free to include Scala code to generate your own in-line generators (see the usertype and startime fields of the example template). 
+As you can see in the template you firstly should import the classes that you will need within the template. Then you will define a json-like structure where you define how your fields will be called and the generator that you want to use for a specific field, check out the [Data generators section](https://github.com/Stratio/khermes/wiki/Data-generators) to find out more. You are also free to include Scala code to generate your own in-line generators (see the usertype and startime fields of the example template). 
 
 To find out more about twirl templates check out the [twirl github project](https://github.com/playframework/twirl).
 
