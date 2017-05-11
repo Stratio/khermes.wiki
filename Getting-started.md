@@ -28,6 +28,8 @@ After the docker images get downloaded (it might take a while) you will have the
 
 Once everything is running fine follow the next steps to have the khermes environment running on your box:
 
+[[https://github.com/Stratio/khermes/blob/master/doc/getting-started-env.jpg|alt=getting-started-environment]]
+
 ## 1.1. Setting up Khermes
 
 To find out how to set up khermes please read through the [Set up khermes section](https://github.com/Stratio/khermes/wiki/Set-up-Khermes).
